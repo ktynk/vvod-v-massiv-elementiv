@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+#include<stdlib.h>
+int main(){
+    int vmestimost=1;
+    int *arr=(*int)malloc(vmestimost*sizeof(int));
+    int count =0;
+    int x;
+    printf("vvodite znachenia do 0(0-vixod):");
+    while(1)
+    {
+        scanf("%d",&x);
+        if(x==0)break;
+        if(count>=vmestimost)
+        {
+            vmestimost+=1;
+            int *flag=(int*)realloc(arr,vmestimost*sizeof(int));
+            if(flag==NULL){
+                printf("error");
+                free(arr);
+                return 1;
+            }
+    }
+    
+    
+}
